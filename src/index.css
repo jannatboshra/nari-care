@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    background-color: #FAF5F5;
+  }
+}
+
+/* Dreamy pastel aura backdrop */
+.pastel-bg-glow {
+  background: 
+    radial-gradient(circle at 10% 10%, rgba(254, 205, 211, 0.45) 0%, transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(221, 214, 254, 0.45) 0%, transparent 45%),
+    radial-gradient(circle at 50% 70%, rgba(186, 230, 253, 0.35) 0%, transparent 50%),
+    radial-gradient(circle at 90% 90%, rgba(254, 215, 170, 0.35) 0%, transparent 40%),
+    linear-gradient(135deg, #FCF8F8 0%, #FDF4F6 50%, #F8F5FF 100%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px -10px rgba(225, 29, 72, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+}
+
+.glass-card-pastel {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 25px -8px rgba(139, 92, 246, 0.08);
+}
+
+/* Custom scrollbars for clean cute healthcare UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 114, 182, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 114, 182, 0.5);
+}

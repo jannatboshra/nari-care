@@ -1,0 +1,6 @@
+{
+  "name": "NariCare – Menstrual Health Platform",
+  "description": "A modern, empathetic, and culturally tailored menstrual health and wellness platform designed for women in Bangladesh, featuring period tracking, mood logging, pain care, budget diet planning, and educational modules in English and Bangla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
